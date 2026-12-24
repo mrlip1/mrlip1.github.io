@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Карты, книги, 3D, чертежи, ролики и сайты: образцы работ</title>
+<meta name="description" content="Сначала образец, потом договор. Карта для форзаца, детская книга, дом по наброску, чертежи, интро для YouTube и сайты.">
+<meta property="og:title" content="Сначала образец, потом договор">
+<meta property="og:description" content="Карты, книги, 3D, чертежи, ролики и сайты">
+<meta property="og:image" content="https://mrlip1.github.io/i/og.jpg">
+<meta property="og:url" content="https://mrlip1.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='%23fff' stroke='%2314191c' stroke-width='4'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23c8321a'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="i/karta.webp">
+<style>
+@font-face{font-family:PTSans;src:url(pt-sans-regular.woff2);font-display:swap}
+@font-face{font-family:PTSans;src:url(pt-sans-bold.woff2);font-weight:700;font-display:swap}
+@font-face{font-family:PTSerif;src:url(pt-serif-regular.woff2);font-display:swap}
+@font-face{font-family:PTSerif;src:url(pt-serif-bold.woff2);font-weight:700;font-display:swap}
+@font-face{font-family:PTSerif;src:url(pt-serif-italic.woff2);font-style:italic;font-display:swap}
+:root{--tush:#14191c;--more:#dde7ea;--put:#c8321a;--tih:#4d5a60;--pole:clamp(20px,5vw,88px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--tush);font:18px/1.55 PTSans,"PT Sans",sans-serif}
+img{display:block;width:100%;height:auto}
+a{color:inherit;text-decoration-color:var(--put);text-decoration-thickness:2px;text-underline-offset:.22em}
+a:hover{color:var(--put)}
+:focus-visible{outline:3px solid var(--put);outline-offset:4px}
+h1,h2,h3,p,figure{margin:0}
+h1,h2{font-family:PTSerif,"PT Serif",serif;font-weight:700;letter-spacing:-.015em;text-wrap:balance}
+h3{font-size:22px;line-height:1.25;text-wrap:balance}
+p{text-wrap:pretty}
+
+/* первый экран: настоящая карта, порты на берегу ведут к разделам */
+.more{position:relative;background:var(--more);overflow:hidden;height:clamp(max(560px,49vw),100svh,62.5vw)}
+.more svg{position:absolute;inset:0;width:100%;height:100%}
+.more .uzk{display:none}
+.slovo{position:absolute;left:var(--pole);top:50%;transform:translateY(-42%);width:min(37.5vw,680px)}
+h1{font-size:clamp(38px,4.7vw,84px);line-height:1.02}
+.slovo p{margin-top:1.1em;font-size:clamp(17px,1.35vw,22px);max-width:29em}
+.port text{font:700 4.5px PTSerif,"PT Serif",serif;fill:var(--tush);paint-order:stroke;stroke:var(--more);stroke-width:1.1px;stroke-linejoin:round}
+.port circle{fill:#fff;stroke:var(--tush);stroke-width:.5}
+.port circle+circle{fill:var(--tush);stroke:none}
+.port a{cursor:pointer;text-decoration:none}
+.port a:hover text,.port a:focus-visible text{fill:var(--put)}
+.port a:hover circle+circle,.port a:focus-visible circle+circle{fill:var(--put)}
+.put{fill:none;stroke:var(--put);stroke-width:.62;stroke-dasharray:2.3 1.35}
+
+section{padding:clamp(64px,8vw,128px) var(--pole) 0}
+h2{display:flex;align-items:center;gap:.42em;font-size:clamp(34px,3.6vw,58px);line-height:1.1;margin-bottom:.75em}
+h2::before{content:"";flex:none;width:.42em;height:.42em;border-radius:50%;border:.075em solid var(--tush);background:radial-gradient(circle,var(--put) 0 38%,#fff 42%)}
+h2::after{content:"";flex:1;height:3px;background:repeating-linear-gradient(90deg,var(--put) 0 14px,transparent 14px 22px)}
+.r{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(28px,3.4vw,56px) clamp(20px,2.6vw,44px);align-items:start}
+.r+.r{margin-top:clamp(44px,5vw,80px)}
+.t p{color:var(--tih);margin-top:.5em;max-width:34em}
+.t p+p{margin-top:.7em}
+.t a{color:var(--tush)}.t a:hover{color:var(--put)}
+figure .t{margin-top:16px}.r.pod{margin-top:20px}.r>.t:not(.niz):not(.c4):not(.c5){margin-top:calc(-1*clamp(28px,3.4vw,56px) + 16px)}.pod>.t{margin-top:0!important}
+.k{border:1px solid #cfd8db}
+.c4{grid-column:span 4}.c5{grid-column:span 5}.c6{grid-column:span 6}.c7{grid-column:span 7}.c8{grid-column:span 8}.c12{grid-column:span 12}
+.niz{align-self:end}
+.og{aspect-ratio:1200/630;object-fit:cover}.l43{aspect-ratio:4/3;object-fit:contain}
+.vys{align-self:stretch;position:relative}.vys img{position:absolute;inset:0;height:100%;object-fit:cover}
+.forzac{margin:0 calc(var(--pole)*-1);width:auto;border-block:1px solid #cfd8db}
+.str{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.str img{border:1px solid #cfd8db}
+footer{margin-top:clamp(80px,10vw,160px);background:var(--more);padding:clamp(56px,7vw,112px) var(--pole)}
+footer h2{display:block;margin-bottom:.5em}footer h2::before,footer h2::after{display:none}
+footer .r p{max-width:36em}
+footer .tih{color:var(--tih)}
+
+@media(max-width:860px){
+ body{font-size:17px}
+ .more{height:auto;padding:44px var(--pole) 0}
+ .more .shir{display:none}
+ .more .uzk{display:block;position:static;height:auto;width:calc(100% + var(--pole)*2);margin:22px calc(var(--pole)*-1) 0}
+ .slovo{position:relative;z-index:1;left:0;top:0;transform:none;width:auto}
+ h1{font-size:clamp(38px,11vw,60px)}
+ .port text{font-size:5.4px}
+ .r>*{grid-column:1/-1!important}
+ .r>.p6{grid-column:span 6!important}
+ .r{gap:36px 12px}.r.pod,footer .r{gap:12px}
+ .forzac.sdvig{overflow-x:auto}.forzac.sdvig img{width:190vw;max-width:none}
+ .str{grid-template-columns:repeat(3,72vw);overflow-x:auto;margin-right:calc(var(--pole)*-1);padding-right:var(--pole)}
+ .niz{align-self:start}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="more">
+<svg class="shir" viewBox="0 0 240 150" preserveAspectRatio="xMidYMid slice" role="navigation" aria-label="Разделы">
+<image href="i/karta.webp" width="240" height="150"/>
+<g class="port"><path class="put" d="M173.6,33 Q175.45,44.75 166.3,53.5 Q172.65,64.4 168.0,72.3 Q169.6,84.25 160.2,93.2 Q158.2,103.4 145.2,110.6 Q144.6,120.0 133,126.4"/><a href="#karty" aria-label="Карты"><rect x="171.1" y="29.4" width="20.25" height="7.2" fill="transparent"/><circle cx="173.6" cy="33" r="1.35"/><circle cx="173.6" cy="33" r=".62"/><text x="177.0" y="34.5">Карты</text></a><a href="#knigi" aria-label="Книги"><rect x="163.8" y="49.9" width="20.25" height="7.2" fill="transparent"/><circle cx="166.3" cy="53.5" r="1.35"/><circle cx="166.3" cy="53.5" r=".62"/><text x="169.70000000000002" y="55.0">Книги</text></a><a href="#doma" aria-label="Дома и интерьеры"><rect x="165.5" y="68.7" width="47.2" height="7.2" fill="transparent"/><circle cx="168.0" cy="72.3" r="1.35"/><circle cx="168.0" cy="72.3" r=".62"/><text x="171.4" y="73.8">Дома и интерьеры</text></a><a href="#chertezhi" aria-label="Чертежи"><rect x="157.7" y="89.60000000000001" width="25.150000000000002" height="7.2" fill="transparent"/><circle cx="160.2" cy="93.2" r="1.35"/><circle cx="160.2" cy="93.2" r=".62"/><text x="163.6" y="94.7">Чертежи</text></a><a href="#roliki" aria-label="Ролики"><rect x="142.7" y="107.0" width="22.700000000000003" height="7.2" fill="transparent"/><circle cx="145.2" cy="110.6" r="1.35"/><circle cx="145.2" cy="110.6" r=".62"/><text x="148.6" y="112.1">Ролики</text></a><a href="#sajty" aria-label="Сайты"><rect x="130.5" y="122.80000000000001" width="20.25" height="7.2" fill="transparent"/><circle cx="133" cy="126.4" r="1.35"/><circle cx="133" cy="126.4" r=".62"/><text x="136.4" y="127.9">Сайты</text></a></g>
+</svg>
+<div class="slovo">
+<h1>Сначала образец, потом договор</h1>
+<p>Пришлите задачу, и я сделаю небольшой кусок по вашим материалам: страницу, кадр или узел чертежа. По нему и решите, работать ли вместе.</p>
+</div>
+<svg class="uzk" viewBox="103 8 124 139" role="navigation" aria-label="Разделы">
+<image href="i/karta.webp" width="240" height="150"/>
+<g class="port"><path class="put" d="M173.6,33 Q175.45,44.75 166.3,53.5 Q172.65,64.4 168.0,72.3 Q169.6,84.25 160.2,93.2 Q158.2,103.4 145.2,110.6 Q144.6,120.0 133,126.4"/><a href="#karty" aria-label="Карты"><rect x="171.1" y="29.4" width="20.25" height="7.2" fill="transparent"/><circle cx="173.6" cy="33" r="1.35"/><circle cx="173.6" cy="33" r=".62"/><text x="177.0" y="34.5">Карты</text></a><a href="#knigi" aria-label="Книги"><rect x="163.8" y="49.9" width="20.25" height="7.2" fill="transparent"/><circle cx="166.3" cy="53.5" r="1.35"/><circle cx="166.3" cy="53.5" r=".62"/><text x="169.70000000000002" y="55.0">Книги</text></a><a href="#doma" aria-label="Дома и интерьеры"><rect x="165.5" y="68.7" width="47.2" height="7.2" fill="transparent"/><circle cx="168.0" cy="72.3" r="1.35"/><circle cx="168.0" cy="72.3" r=".62"/><text x="171.4" y="73.8">Дома и интерьеры</text></a><a href="#chertezhi" aria-label="Чертежи"><rect x="157.7" y="89.60000000000001" width="25.150000000000002" height="7.2" fill="transparent"/><circle cx="160.2" cy="93.2" r="1.35"/><circle cx="160.2" cy="93.2" r=".62"/><text x="163.6" y="94.7">Чертежи</text></a><a href="#roliki" aria-label="Ролики"><rect x="142.7" y="107.0" width="22.700000000000003" height="7.2" fill="transparent"/><circle cx="145.2" cy="110.6" r="1.35"/><circle cx="145.2" cy="110.6" r=".62"/><text x="148.6" y="112.1">Ролики</text></a><a href="#sajty" aria-label="Сайты"><rect x="130.5" y="122.80000000000001" width="20.25" height="7.2" fill="transparent"/><circle cx="133" cy="126.4" r="1.35"/><circle cx="133" cy="126.4" r=".62"/><text x="136.4" y="127.9">Сайты</text></a></g>
+</svg>
+</header>
+
+<main>
+<section id="karty">
+<h2>Карты</h2>
+<div class="forzac sdvig"><img src="i/forzac.webp" width="2000" height="1445" alt="Чёрно-белая карта Ближнего Востока с рельефом штрихами и двумя маршрутами" loading="lazy"></div>
+<div class="r pod">
+<div class="t c5"><h3>«Два пути в изгнание», разворот форзаца</h3></div>
+<div class="t c7"><p style="margin-top:0">340 × 244 мм, одна краска. Горы набраны штрихами по настоящим высотам, берега и реки взяты из открытых геоданных. Издательство получает вектор со слоями и живым текстом, поэтому подпись можно поправить без меня.</p><p>Камчатка в начале страницы нарисована так же.</p></div>
+</div>
+</section>
+
+<section id="knigi">
+<h2>Книги</h2>
+<div class="r">
+<figure class="c12"><img src="i/barsuk-1.webp" width="1693" height="1142" alt="Разворот: барсук в кладовой маяка ищет ключи, лампочки и ракушки" loading="lazy"></figure>
+<div class="t c4"><h3>«Кто погасил маяк?», книга с заданиями для 4–6 лет</h3><p>Три пробных разворота. В кладовой спрятаны ровно четыре ключа, пять лампочек и три ракушки, у лабиринта один верный путь.</p><p>Картинки рисует нейросеть. Я собираю из них сцену, правлю свет и готовлю файл для типографии.</p></div>
+<figure class="c4 p6"><img src="i/barsuk-2.webp" width="1400" height="944" alt="Разворот с лабиринтом: барсук поднимается по лестнице маяка" loading="lazy"></figure>
+<figure class="c4 p6"><img src="i/barsuk-3.webp" width="1400" height="944" alt="Разворот: барсук у большой лампы маяка" loading="lazy"></figure>
+</div>
+<div class="r">
+<div class="str c8"><img src="i/sneg-02.webp" width="800" height="1139" alt="Страница со схемой: ветер сдувает снег к стене дома" loading="lazy"><img src="i/sneg-05.webp" width="800" height="1139" alt="Страница с графиком веса снега у стены" loading="lazy"><img src="i/sneg-06.webp" width="800" height="1139" alt="Страница с таблицей стропил" loading="lazy"></div>
+<div class="t c4"><h3>«Снег у стены», глава о верандах</h3><p>Почему сугроб у дома тяжелее снега на крыше и какие стропила под него ставить. Текст, расчёты, схемы и вёрстка, одиннадцать страниц.</p><p><a href="https://mrlip1.github.io/sneg-u-steny/">Прочитать главу</a></p></div>
+</div>
+</section>
+
+<section id="doma">
+<h2>Дома и интерьеры</h2>
+<div class="r">
+<figure class="c8"><img src="i/dom-vecher.webp" width="2000" height="1125" alt="Дом с двускатной крышей вечером, в окнах горит свет" loading="lazy"><figcaption class="t"><h3>Дом по наброску</h3><p>Размеры, скат крыши и окна взяты с листка. Участок, деревья и трава тоже смоделированы.</p></figcaption></figure>
+<figure class="c4"><img class="k" src="i/dom-nabrosok.webp" width="1000" height="1320" alt="Набросок того же дома от руки с размерами" loading="lazy"></figure>
+</div>
+<div class="r">
+<figure class="c4 p6 vys"><img src="i/kabina.webp" width="1000" height="1250" alt="Кабинка с низкой перегородкой в детском саду" loading="lazy"></figure>
+<figure class="c8 p6"><img src="i/kit.webp" width="1600" height="1067" alt="Умывальная детского сада с китом из плитки" loading="lazy"></figure>
+<div class="t c8" style="grid-column:5/13"><h3>Умывальная в детском саду</h3><p>Кит сложен из обычной квадратной плитки, раковины и перегородки сделаны по росту детей.</p></div>
+</div>
+<div class="r">
+<figure class="c7"><img src="i/len.webp" width="1300" height="975" alt="Складки льняной ткани крупно" loading="lazy"></figure>
+<div class="t c5 niz"><h3>Лён из скана</h3><p>Из двух мятых сканов собран материал для 3D, на котором не видно повтора. <a href="https://mrlip1.github.io/len-skan/">Как это сделано</a></p></div>
+</div>
+</section>
+
+<section id="chertezhi">
+<h2>Чертежи</h2>
+<div class="r">
+<figure class="c6"><img src="i/veranda.webp" width="1800" height="1350" alt="Макет веранды в разрезе: видны стропила, обрешётка и кровля" loading="lazy"></figure>
+<figure class="c6"><img class="k l43" src="i/veranda-list.webp" width="1600" height="1131" alt="План стропил с красными пометками, где размеры не сходятся" loading="lazy"></figure>
+<div class="t c7"><h3>Веранда 17 метров</h3><p>Прежде чем чертить, проверил задание. Красным на плане отмечены места, где размеры спорят друг с другом, рядом список того, что нужно домерить.</p></div>
+</div>
+<div class="r">
+<figure class="c6"><img src="i/garazh.webp" width="1300" height="975" alt="Макет гаража: часть стен снята, виден стальной каркас" loading="lazy"><figcaption class="t"><h3>Гараж 5 × 10</h3><p>Стальной каркас и сэндвич-панели. Половина стен снята, чтобы было видно, как всё держится.</p></figcaption></figure>
+<figure class="c6"><img src="i/stakan.webp" width="1300" height="975" alt="Стопка пластиковых стаканов и стакан в разрезе" loading="lazy"><figcaption class="t"><h3>Стакан под литьё</h3><p>Модель с уклонами под пресс-форму и ровной толщиной стенки. Отдаю STEP и чертёж.</p></figcaption></figure>
+</div>
+</section>
+
+<section id="roliki">
+<h2>Ролики</h2>
+<div class="r">
+<figure class="c12"><a href="https://mrlip1.github.io/long-count/"><img src="i/boj.webp" width="1600" height="900" alt="Кадр: боксёр у канатов и надпись «14 seconds?»" loading="lazy"></a>
+<figcaption class="t"><h3>The Long Count, интро для YouTube</h3><p>Чикаго, 1927 год. Чемпион на полу, а рефери не считает. Полторы минуты, на английском: сценарий, монтаж, графика и звук. <a href="https://mrlip1.github.io/long-count/">Смотреть</a></p></figcaption></figure>
+</div>
+<div class="r">
+<figure class="c6"><a href="https://mrlip1.github.io/rilsy/"><img class="og" src="i/rils.webp" width="1200" height="630" alt="Кадр до монтажа и две обложки рилсов" loading="lazy"></a><figcaption class="t"><h3>Два рилса из одной записи</h3><p>Из длинной съёмки в музее собраны две короткие истории. <a href="https://mrlip1.github.io/rilsy/">Сравнить до и после</a></p></figcaption></figure>
+<figure class="c6"><a href="https://mrlip1.github.io/zec-visuals/"><img class="og" src="i/nu8.webp" width="1200" height="675" alt="Кадр: дерево из кубиков и подпись Bonsai" loading="lazy"></a><figcaption class="t"><h3>Обновление Zcash за 42 секунды</h3><p>Сцены нарисованы кодом, поэтому язык и длину можно менять без перерисовки. <a href="https://mrlip1.github.io/zec-visuals/">Смотреть</a></p></figcaption></figure>
+</div>
+</section>
+
+<section id="sajty">
+<h2>Сайты</h2>
+<div class="r">
+<figure class="c12"><a href="https://mrlip1.github.io/stellazh/"><img class="k" src="i/stellazh.webp" width="1600" height="1000" alt="Конфигуратор: книжный стеллаж с размерами и ценой" loading="lazy"></a>
+<figcaption class="t"><h3>Стеллаж под вашу стену</h3><p>Покупатель тянет мебель за край, цена и раскрой пересчитываются сразу. <a href="https://mrlip1.github.io/stellazh/">Попробовать</a></p></figcaption></figure>
+</div>
+<div class="r">
+<figure class="c6"><a href="https://mrlip1.github.io/six-evenings/"><img src="i/six.webp" width="1600" height="1000" alt="Первый экран курса: Млечный Путь над лесом" loading="lazy"></a><figcaption class="t"><h3>Шесть вечеров</h3><p>Страница курса по звёздному небу. Положение Луны, планет и звёзд считается прямо в браузере. <a href="https://mrlip1.github.io/six-evenings/">Открыть</a></p></figcaption></figure>
+<figure class="c6"><a href="https://mrlip1.github.io/fortochka/"><img src="i/fortochka.webp" width="1200" height="750" alt="Магазин: красный ежедневник и карты на столе" loading="lazy"></a><figcaption class="t"><h3>Форточка</h3><p>Магазин на два товара. И бренд, и сами предметы придуманы для примера. <a href="https://mrlip1.github.io/fortochka/">Открыть</a></p></figcaption></figure>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="r">
+<h2 class="c7">Пришлите задачу, начну с образца</h2>
+<div class="c5"><p>Если ссылку прислал я, просто ответьте на то же письмо или сообщение. Ещё меня можно найти <a href="https://www.fl.ru/users/mrlip/">на FL.ru</a>.</p>
+<p class="tih" style="margin-top:1.2em">Всё на этой странице сделано как образцы: по заданиям с бирж и на свои темы. Работаю с нейросетями. Они рисуют, пишут код и помогают считать, а я проверяю результат, прежде чем его показать.</p></div>
+</div>
+</footer>
+</body>
+</html>
